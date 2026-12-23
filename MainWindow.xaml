@@ -43,5 +43,6 @@
                 <ComboBoxItem Content="Control" ToolTip="Move with WASD or arrow keys"/>
             </ComboBox>
         </Canvas>
+        <Button x:Name="KillAllButton" Content="Kill All" FontSize="20" Click="KillAllButton_Click" Canvas.Left="410" Canvas.Top="266" Width="118" Height="40" Background="LightCoral" IsEnabled="False" HorizontalAlignment="Center" VerticalAlignment="Top"/>
     </Canvas>
 </Window>

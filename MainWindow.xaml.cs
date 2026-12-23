@@ -271,6 +271,19 @@ namespace GifPets
             pets.Add(item);
             PetsCombobox.SelectedItem = item;
             pet.Show();
+            UpdateGuh();
+        }
+
+        private void UpdateGuh()
+        {
+            if (pets.Count > 0)
+            {
+                KillAllButton.IsEnabled = true;
+            }
+            else
+            {
+                KillAllButton.IsEnabled = false;
+            }
         }
 
         // mostly found online i couldn't bother to make it myself :3
@@ -352,6 +365,7 @@ namespace GifPets
                 if (item is not null)
                 {
                     pets.Remove(item);
+                    UpdateGuh();
                 }
             }
         }
@@ -385,6 +399,16 @@ namespace GifPets
             {
                 item.Pet.Close();
             }
+        }
+
+        private void KillAllButton_Click(object sender, RoutedEventArgs e)
+        {
+            foreach (PetListItem item in pets.ToArray())
+            {
+                item.Pet.Close();
+            }
+
+            pets.Clear();
         }
     }
 }
