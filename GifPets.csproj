@@ -7,8 +7,12 @@
 	  <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <UseWPF>true</UseWPF>
-    <ApplicationIcon>Papyrus.ico</ApplicationIcon>
+    <ApplicationIcon>djhaskjdjfskd.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="djhaskjdjfskd.ico" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Magick.NET-Q8-AnyCPU" Version="15.1.2" />
