@@ -1,5 +1,6 @@
 # Gif Pets
-Customizable desktop pets!!
+Customizable desktop pets!!\
+(Requires .NET to be installed)
 
 ## How to use
 Load a GIF file and click **Spawn**, this will open a new draggable window containing your gif.\
